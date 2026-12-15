@@ -2,7 +2,9 @@ Github identifiers of authors, in alphabetical order:
 
 aoustry
 dusanparipovic
+GuillaumeMaistre
 Juliette-Gerbaux
 nikolaredstork
+payetvin
 tbittar
 
