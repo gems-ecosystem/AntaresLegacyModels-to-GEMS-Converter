@@ -74,3 +74,23 @@ The `--conf` and `--logging` arguments are optional — they default to `data/co
 ## License
 
 [Mozilla Public License v2.0](LICENSE)
+
+## Contributing
+
+Contributions are welcome. This repository follows the [contribution guide](https://github.com/gems-ecosystem/GEMS/blob/main/CONTRIBUTING.md), the [code of conduct](https://github.com/gems-ecosystem/GEMS/blob/main/CODE_OF_CONDUCT.md), the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) and the [governance](https://github.com/gems-ecosystem/GEMS/blob/main/GOVERNANCE.md) of the GEMS project, kept in the GEMS repository.
+
+## Support
+
+Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter/issues) of this repository. Issues that concern the GEMS language or its documentation go to the [GEMS issue tracker](https://github.com/gems-ecosystem/GEMS/issues).
+
+Mailing lists and communication channels: TO BE CONFIRMED BY THE MAINTAINERS.
+
+Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
+
+## Security
+
+Do not report a security vulnerability in a public issue. Follow the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) of the GEMS project.
+
+## Releases
+
+Published versions are listed on the [releases page](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter/releases) and on [PyPI](https://pypi.org/project/antares-legacy-gems-converter/). [COMPATIBILITY.md](COMPATIBILITY.md) gives, for each version, the Antares Simulator, antares-craft and GemsPy versions it works with, and its main changes.
