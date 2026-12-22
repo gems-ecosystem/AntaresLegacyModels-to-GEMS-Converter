@@ -27,6 +27,7 @@ path = [
   "*.md",
   "AUTHORS.txt",
   "dependencies.json",
+  "docs/**/*.md",
   "pyproject.toml",
   "pytest.ini",
   "uv.lock",
