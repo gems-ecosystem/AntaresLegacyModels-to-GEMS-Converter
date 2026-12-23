@@ -59,7 +59,7 @@ Runtime and development Python packages are pinned to exact versions in `pyproje
 | pytest-xdist | 3.8.0 |
 | mypy | 2.1.0 |
 | types-pyyaml | 6.0.12 |
-| black | 23.7.0 |
+| black | 25.12.0 |
 
 ## Compatibility Rules
 
