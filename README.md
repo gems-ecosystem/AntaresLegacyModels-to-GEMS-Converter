@@ -1,5 +1,6 @@
 # AntaresLegacyModels-to-GEMS-Converter
 
+[![CI](https://github.com/AntaresSimulatorTeam/AntaresLegacyModels-to-GEMS-Converter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AntaresSimulatorTeam/AntaresLegacyModels-to-GEMS-Converter/actions/workflows/ci.yml)
 [![License: MPL v2](https://img.shields.io/badge/License-MPLv2-blue.svg)](https://www.mozilla.org/en-US/MPL/2.0/)
 [![Python](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/)
 
