@@ -107,6 +107,8 @@ The `--conf` and `--logging` arguments are optional — they default to `data/co
 
 [Mozilla Public License v2.0](LICENSE)
 
+AntaresLegacyModels-to-GEMS-Converter was started by [RTE](https://www.rte-france.com). Thanks to all its contributors, listed in [AUTHORS.txt](AUTHORS.txt).
+
 ## Contributing
 
 Contributions are welcome. This repository follows the [contribution guide](https://github.com/gems-ecosystem/GEMS/blob/main/CONTRIBUTING.md), the [code of conduct](https://github.com/gems-ecosystem/GEMS/blob/main/CODE_OF_CONDUCT.md), the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) and the [governance](https://github.com/gems-ecosystem/GEMS/blob/main/GOVERNANCE.md) of the GEMS project, kept in the GEMS repository.
