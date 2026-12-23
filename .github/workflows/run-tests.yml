@@ -38,6 +38,9 @@ on:
         description: 'Outcome of the test run (success or failure)'
         value: ${{ jobs.tests.outputs.test_outcome }}
 
+permissions:
+  contents: read
+
 jobs:
   tests:
     name: Tests
