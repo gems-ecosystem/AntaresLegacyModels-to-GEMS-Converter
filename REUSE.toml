@@ -13,12 +13,11 @@
 version = 1
 
 # Files without a license header: formats without comments, documentation,
-# configuration, test data, and files that must stay byte-identical to a
-# tracked checksum or to their copy in the GEMS repository.
-# Not listed, on purpose, until their origin is confirmed: in the test studies
-# under tests/input_converter/resources/, the study icon, the .txt files under
-# input/ and input_nuclear_FR/, the saved simulation output and the CSV file
-# under user/.
+# configuration, and files that must stay byte-identical to a tracked checksum
+# or to their copy in the GEMS repository.
+# Not listed, on purpose, until their origin is confirmed: the load series in
+# tests/antares_historic/data/ and the test studies under
+# tests/input_converter/resources/, except the reference files of the tests.
 [[annotations]]
 path = [
   ".gitignore",
@@ -35,15 +34,7 @@ path = [
   "src/antares_gems_converter/libs/*/CHANGELOG-*.md",
   "src/antares_gems_converter/libs/*/*.sha256",
   "tests/antares_historic/antares-resources/**",
-  "tests/antares_historic/data/*.txt",
-  "tests/input_converter/resources/*/*.ini",
-  "tests/input_converter/resources/*/input/**/*.ini",
-  "tests/input_converter/resources/*/layers/*.ini",
   "tests/input_converter/resources/*/reference*.yaml",
-  "tests/input_converter/resources/*/settings/*.dat",
-  "tests/input_converter/resources/*/settings/*.ini",
-  "tests/input_converter/resources/*/settings/comments.txt",
-  "tests/input_converter/resources/*/study.antares",
 ]
 SPDX-FileCopyrightText = "Copyright (c) 2024, RTE (https://www.rte-france.com)"
 SPDX-License-Identifier = "MPL-2.0"
