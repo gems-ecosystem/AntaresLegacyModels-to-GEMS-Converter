@@ -10,6 +10,7 @@
 #
 # This file is part of the GEMS Ecosystem project.
 """Hybrid mode: delete or blank the legacy objects replaced by GEMS components."""
+
 import logging
 from typing import Mapping
 
