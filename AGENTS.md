@@ -476,7 +476,7 @@ uv run pytest --cov=antares_gems_converter --cov=antares_runner --cov-report=htm
 
 ## CI Pipeline (`.github/workflows/ci.yml`)
 
-Runs on every push to any branch:
+Runs on pull requests and on every push to `main`:
 
 1. Install deps (`uv sync --group dev`)
 2. Type checking: `mypy src/`
@@ -495,7 +495,7 @@ The steps live in the reusable `run-tests.yml`, also used by the weekly dependen
 - **`main`** — stable releases
 - Feature branches from `main`, PRs back to `main`
 - No direct pushes to `main`
-- CI runs on every push
+- CI runs on pull requests and on every push to `main`
 
 > **Full ecosystem developer guide:** the authoritative branching, versioning, CI/CD, and release process for all repositories (including this converter) lives in the GEMS Developer Guidelines, published at <https://gems-energy.readthedocs.io/en/latest/support/dev-guidelines/>. Fetch this page (e.g. via WebFetch) before any branching, versioning, or release work.
 
