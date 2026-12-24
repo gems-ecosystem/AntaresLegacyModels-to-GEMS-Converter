@@ -8,10 +8,11 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 """Read the legacy scenario builder (SB) entries of the legacy object a
 component reads, clear the entries of deleted objects, and write
 modeler-scenariobuilder.dat."""
+
 import logging
 from pathlib import Path
 from typing import Optional

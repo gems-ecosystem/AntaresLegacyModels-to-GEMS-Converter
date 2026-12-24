@@ -59,7 +59,7 @@ Runtime and development Python packages are pinned to exact versions in `pyproje
 | pytest-xdist | 3.8.0 |
 | mypy | 2.1.0 |
 | types-pyyaml | 6.0.12 |
-| black | 25.12.0 |
+| black | 26.12.0 |
 
 ## Compatibility Rules
 
@@ -71,8 +71,8 @@ Runtime and development Python packages are pinned to exact versions in `pyproje
 | Component | Current Version | Version File |
 |-----------|----------------|--------------|
 | Converter | 0.5.2 | `pyproject.toml` |
-| Antares Legacy Investment Candidates Library | 1.0.0 | `src/antares_gems_converter/libs/antares_legacy_investment_candidates/antares_legacy_investment_candidates.yml` |
-| Antares Legacy Models Library | 2.6.0 | `src/antares_gems_converter/libs/antares_historic/antares_legacy_models.yml` |
+| Antares Legacy Investment Candidates Library | 1.0.1 | `src/antares_gems_converter/libs/antares_legacy_investment_candidates/antares_legacy_investment_candidates.yml` |
+| Antares Legacy Models Library | 2.6.1 | `src/antares_gems_converter/libs/antares_historic/antares_legacy_models.yml` |
 | Antares-Simulator | 10.2.1 | `dependencies.json` |
 | antares-craft | 0.21.0 | `pyproject.toml` |
 | GemsPy | 0.3.0 | `pyproject.toml` |

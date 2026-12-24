@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 library:
   id: antares_legacy_investment_candidates
   description: >-
@@ -24,7 +24,7 @@ library:
     connected cluster's nominal capacity (nominal_capacity x unit_count) must
     cover the existing capacity plus the largest investment: in accurate unit
     commitment, it still bounds the cluster's generation.
-  version: "1.0.0"
+  version: "1.0.1"
   taxonomy: antares_legacy_taxonomy
 
   port-types:

@@ -1,0 +1,40 @@
+# Copyright (c) 2024, RTE (https://www.rte-france.com)
+#
+# See AUTHORS.txt
+#
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+#
+# SPDX-License-Identifier: MPL-2.0
+#
+# This file is part of the GEMS Ecosystem project.
+
+version = 1
+
+# Files without a license header: formats without comments, documentation,
+# configuration, and files that must stay byte-identical to a tracked checksum
+# or to their copy in the GEMS repository.
+# Not listed, on purpose, until their origin is confirmed: the load series in
+# tests/antares_historic/data/ and the test studies under
+# tests/input_converter/resources/, except the reference files of the tests.
+[[annotations]]
+path = [
+  ".gitignore",
+  ".github/*.md",
+  ".github/ISSUE_TEMPLATE/**",
+  "*.md",
+  "AUTHORS.txt",
+  "dependencies.json",
+  "docs/**/*.md",
+  "pyproject.toml",
+  "pytest.ini",
+  "uv.lock",
+  "src/antares_gems_converter/input_converter/data/config.ini",
+  "src/antares_gems_converter/libs/*/CHANGELOG-*.md",
+  "src/antares_gems_converter/libs/*/*.sha256",
+  "tests/antares_historic/antares-resources/**",
+  "tests/input_converter/resources/*/reference*.yaml",
+]
+SPDX-FileCopyrightText = "Copyright (c) 2024, RTE (https://www.rte-france.com)"
+SPDX-License-Identifier = "MPL-2.0"
