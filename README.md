@@ -118,6 +118,8 @@ Contributions are welcome. This repository follows the [contribution guide](http
 
 Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter/issues) of this repository. Issues that concern the GEMS language or its documentation go to the [GEMS issue tracker](https://github.com/gems-ecosystem/GEMS/issues).
 
+General contact: <gems-ecosystem@rte-france.com>
+
 Mailing lists and communication channels: TO BE CONFIRMED BY THE MAINTAINERS.
 
 Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
