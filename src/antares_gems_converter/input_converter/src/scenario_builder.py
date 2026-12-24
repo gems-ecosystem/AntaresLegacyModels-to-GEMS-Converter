@@ -12,6 +12,7 @@
 """Read the legacy scenario builder (SB) entries of the legacy object a
 component reads, clear the entries of deleted objects, and write
 modeler-scenariobuilder.dat."""
+
 import logging
 from pathlib import Path
 from typing import Optional

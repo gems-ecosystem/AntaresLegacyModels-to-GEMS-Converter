@@ -10,6 +10,7 @@
 #
 # This file is part of the GEMS Ecosystem project.
 """Check the conversion templates against the GEMS library models."""
+
 from antares_gems_converter.input_converter.src.parsing import (
     ConversionTemplate,
     parse_library,

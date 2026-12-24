@@ -480,7 +480,7 @@ Runs on pull requests and on every push to `main`:
 
 1. Install deps (`uv sync --group dev`)
 2. Type checking: `mypy src/`
-3. Format checking: `black --check --diff` (Black 23.7.x)
+3. Format checking: `black --check --diff` (Black 26.12.x)
 4. Consistency checks: `pytest tests/consistency` (fails fast, before the Antares download)
 5. Download and extract Antares Simulator binary (version from `dependencies.json`), and export its `bin` folder as `ANTARES_BIN_DIR`
 6. Run the other tests (`--ignore=tests/consistency`)
