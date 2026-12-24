@@ -10,6 +10,11 @@ Versioning follows the rules defined in `COMPATIBILITY.md`:
 
 ---
 
+## [1.0.1]
+
+### Changed
+- The file header names the GEMS Ecosystem project. No model changes.
+
 ## [1.0.0]
 
 - Initial release.
