@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 #
 # Weekly update pull requests, one per ecosystem. The github-actions entry
 # also keeps the commit SHAs pinned in .github/workflows up to date.
