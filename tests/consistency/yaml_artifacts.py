@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 """Discovery of the YAML artifacts checked by the consistency tests.
 
 Every YAML file under ``src/antares_gems_converter`` is classified by its root

@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 """E2E tests of the antares_legacy_investment_candidates library.
 
 - Equivalence with legacy (antares-solver, as for the other libraries): a

@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 """Guards that every YAML artifact of the package is covered by the consistency tests.
 
 The consistency tests (test_taxonomies, test_catalogs, test_views_builder)
