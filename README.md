@@ -130,4 +130,4 @@ Do not report a security vulnerability in a public issue. Follow the [security p
 
 ## Releases
 
-Published versions are listed on the [releases page](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter/releases) and on [PyPI](https://pypi.org/project/antares-legacy-gems-converter/). [COMPATIBILITY.md](COMPATIBILITY.md) gives, for each version, the Antares Simulator, antares-craft and GemsPy versions it works with, and its main changes.
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/AntaresLegacyModels-to-GEMS-Converter/releases) and on [PyPI](https://pypi.org/project/antares-legacy-gems-converter/). [COMPATIBILITY.md](COMPATIBILITY.md) gives, for each version, the Antares Simulator, antares-craft and GemsPy versions it works with, and its main changes.
