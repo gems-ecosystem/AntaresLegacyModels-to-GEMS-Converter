@@ -1,5 +1,6 @@
 # AntaresLegacyModels-to-GEMS-Converter
 
+[![CI](https://github.com/AntaresSimulatorTeam/AntaresLegacyModels-to-GEMS-Converter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AntaresSimulatorTeam/AntaresLegacyModels-to-GEMS-Converter/actions/workflows/ci.yml)
 [![License: MPL v2](https://img.shields.io/badge/License-MPLv2-blue.svg)](https://www.mozilla.org/en-US/MPL/2.0/)
 [![Python](https://img.shields.io/badge/python-3.x-blue.svg)](https://www.python.org/)
 
@@ -9,7 +10,7 @@ A Python tool that converts [Antares Simulator](https://antares-simulator.readth
 
 [Antares Simulator](https://antares-simulator.readthedocs.io/en/latest/) is an open-source power system simulator developed by RTE to assess the adequacy and economic performance of interconnected energy systems. Historically, the mathematical models of its components — thermal clusters, hydro units, short-term storage, and so on — were defined implicitly inside the solver's code.
 
-[GEMS](https://gems-energy.readthedocs.io/en/latest/) (Generic Energy Modelling Scheme) is a high-level modelling language that brings these model definitions out of the codebase and into plain YAML files, where variables, parameters, and constraints are expressed using natural mathematical syntax. A GEMS model library can be used directly with [Antares Simulator's dynamic modeler](https://antares-simulator.readthedocs.io/en/latest/user-guide/modeler/01-overview-modeler/) or with the [GemsPy](https://github.com/AntaresSimulatorTeam/GemsPy) Python interpreter.
+[GEMS](https://gems-energy.readthedocs.io/en/latest/) (Generic Energy Modelling Scheme) is a high-level modelling language that brings these model definitions out of the codebase and into plain YAML files, where variables, parameters, and constraints are expressed using natural mathematical syntax. A GEMS model library can be used directly with [Antares Simulator's dynamic modeler](https://antares-simulator.readthedocs.io/en/latest/reference/modeler/01-overview-modeler/) or with the [GemsPy](https://github.com/AntaresSimulatorTeam/GemsPy) Python interpreter.
 
 ## Purpose
 
@@ -106,3 +107,27 @@ The `--conf` and `--logging` arguments are optional — they default to `data/co
 ## License
 
 [Mozilla Public License v2.0](LICENSE)
+
+AntaresLegacyModels-to-GEMS-Converter was started by [RTE](https://www.rte-france.com). Thanks to all its contributors, listed in [AUTHORS.txt](AUTHORS.txt).
+
+## Contributing
+
+Contributions are welcome. This repository follows the [contribution guide](https://github.com/gems-ecosystem/GEMS/blob/main/CONTRIBUTING.md), the [code of conduct](https://github.com/gems-ecosystem/GEMS/blob/main/CODE_OF_CONDUCT.md), the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) and the [governance](https://github.com/gems-ecosystem/GEMS/blob/main/GOVERNANCE.md) of the GEMS project, kept in the GEMS repository.
+
+## Support
+
+Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter/issues) of this repository. Issues that concern the GEMS language or its documentation go to the [GEMS issue tracker](https://github.com/gems-ecosystem/GEMS/issues).
+
+General contact: <gems-ecosystem@rte-france.com>
+
+Mailing lists and communication channels: TO BE CONFIRMED BY THE MAINTAINERS.
+
+Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
+
+## Security
+
+Do not report a security vulnerability in a public issue. Follow the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) of the GEMS project.
+
+## Releases
+
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/AntaresLegacyModels-to-GEMS-Converter/releases) and on [PyPI](https://pypi.org/project/antares-legacy-gems-converter/). [COMPATIBILITY.md](COMPATIBILITY.md) gives, for each version, the Antares Simulator, antares-craft and GemsPy versions it works with, and its main changes.
